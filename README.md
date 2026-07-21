@@ -10,7 +10,7 @@ I don't rebuild everything as a public demo. The point is to show real, operated
 |---|---|---|---|
 | [LinkedIn Drafting Agent](https://github.com/kigansolutions/linkedin-trigger-agent) | Weekly agent that sources live discussion, drafts a LinkedIn post in my voice, hands it off for review | Claude Agent SDK · Trigger.dev · ClickUp API | Public, in production |
 | [Newsletter Automation](https://github.com/kigansolutions/newsletter-automation) | Research-to-send pipeline: sourcing, branded copy, charts/AI imagery, HTML build, Gmail draft | Python · Gmail API · WAT framework | Public, in production |
-| Hermes — AI Agent Platform | Self-hosted platform adapted from Nous Research's open agent framework: 6 MCP servers, 40+ tools, persistent memory with vector search, daily automated briefings | Python · MCP · Ollama · LangGraph · CrewAI · Chroma/Qdrant · Tailscale | Private — infrastructure I run on daily |
+| Hermes — AI Agent Platform | Self-hosted platform adapted from Nous Research's open agent framework, with persistent memory (vector search) and daily automated briefings | Python · MCP · Ollama · LangGraph · CrewAI · Chroma/Qdrant · Tailscale | Private — infrastructure I run on daily |
 | Seagulls Payroll Management Platform | SARS-compliant payroll for South African SMEs: PAYE/UIF/SDL automation, EMP201/IRP5 reporting, employee self-service with WhatsApp payslip delivery | Django 4.2 · PostgreSQL · WhatsApp integration | Private — production, running monthly payroll |
 | n8n AI Automation Workflows | Self-hosted automation combining local LLM inference, API orchestration, and scheduled intelligence gathering | n8n · Ollama · REST APIs | Private — production |
 
