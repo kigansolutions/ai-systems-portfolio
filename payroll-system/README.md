@@ -1,9 +1,9 @@
 # Payroll System
 
 Full-stack payroll management for South African small and medium enterprises.
-SARS-compliant, multi-tenant, production-deployed.
+SARS-compliant, multi-tenant, and production-ready. Currently paused for rework.
 
-**Status:** Production — private repository (handles employee PII)
+**Status:** Production-ready — private repository (handles employee PII); not currently active
 
 ---
 
